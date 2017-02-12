@@ -1,1 +1,4 @@
-Welcome to the shortcut-win wiki!
+Based on .net 3.5
+
+* .Net 3.5 &copy;
+* OS: Windows XP &copy;
