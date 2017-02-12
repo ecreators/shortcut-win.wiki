@@ -7,7 +7,7 @@ Company: MyData GmbH, Hannover
 
 * [[Description]]
 * [[Why shortcut.exe]]
-* [[Minimum requirements of shortcut.exe]]
+* [[Minimum requirements]] of shortcut.exe
 * [[Manual]]
 * [[Usage]]
 * [[Solved problems]]
