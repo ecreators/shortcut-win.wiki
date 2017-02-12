@@ -1,7 +1,7 @@
 # Welcome to the shortcut-win wiki!
 
-## Author: Björn Frohberg
-## Company: MyData GmbH, Hannover
+Author:  Björn Frohberg<br/>
+Company: MyData GmbH, Hannover
 
 ## List of content
 
